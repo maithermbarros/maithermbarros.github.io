@@ -1,0 +1,26 @@
+@font-face{font-family:"tabler-icons";font-style:normal;font-weight:400;font-display:block;src:url("tabler-icons-subset.woff2") format("woff2")}
+.ti{font-family:"tabler-icons"!important;font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.ti-award:before{content:"\ea2c"}
+.ti-book:before{content:"\ea39"}
+.ti-books:before{content:"\eff2"}
+.ti-brand-linkedin:before{content:"\ec8c"}
+.ti-briefcase:before{content:"\ea46"}
+.ti-calendar-event:before{content:"\ea52"}
+.ti-certificate:before{content:"\ed76"}
+.ti-chevron-left:before{content:"\ea60"}
+.ti-chevron-right:before{content:"\ea61"}
+.ti-dna:before{content:"\ee7d"}
+.ti-external-link:before{content:"\ea99"}
+.ti-file-cv:before{content:"\fa5a"}
+.ti-file-text:before{content:"\eaa2"}
+.ti-list:before{content:"\eb6b"}
+.ti-microphone:before{content:"\eaf0"}
+.ti-mood-kid:before{content:"\ec03"}
+.ti-notes:before{content:"\eb6e"}
+.ti-pencil:before{content:"\eb04"}
+.ti-photo:before{content:"\eb0a"}
+.ti-plus:before{content:"\eb0b"}
+.ti-school:before{content:"\ecf7"}
+.ti-speakerphone:before{content:"\ed61"}
+.ti-users-group:before{content:"\fa21"}
+.ti-x:before{content:"\eb55"}

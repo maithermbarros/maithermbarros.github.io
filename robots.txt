@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maithermbarros.github.io/sitemap.xml
