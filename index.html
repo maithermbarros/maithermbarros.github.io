@@ -77,7 +77,8 @@ nav a:hover{color:#fff}nav a[aria-current=page]{color:#fff;border-color:var(--ac
 <style>
 .path{padding:8px 0 64px;border-top:1px solid #333333}
 .path h2{color:#fff;margin:40px 0 24px}
-.pgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:start}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:36px}.pgrid>div:first-child{max-width:1000px;width:100%;margin:0 auto}
+@media(min-width:900px){.stops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}}
 .map{width:100%;height:auto;display:block;border-radius:10px}
 .map text{font-family:inherit}
 .legend{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:#a8a8a8;margin-top:10px}
@@ -104,7 +105,7 @@ nav a:hover{color:#fff}nav a[aria-current=page]{color:#fff;border-color:var(--ac
 .shift{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:20px;align-items:center;margin-top:40px;padding:24px;border-radius:14px;background:#2a2a2a;text-align:center}
 .shift i{font-size:30px}.shift b{display:block;font-size:19px;font-weight:500;margin-top:6px}.shift small{color:#a8a8a8;font-size:15px}
 .shift .arr{color:#f26b1d;font-size:30px}
-@media(max-width:900px){.pgrid{grid-template-columns:1fr}}
+
 @media(max-width:520px){.shift{grid-template-columns:1fr}}
 </style>
 <section class="path band" id="path"><div class="wrap">
@@ -143,7 +144,7 @@ nav a:hover{color:#fff}nav a[aria-current=page]{color:#fff;border-color:var(--ac
 </ol>
 </div>
 <div class="shift">
-<div><i class="ti ti-dna" aria-hidden="true"></i><b>Research scientist</b><small>veterinary science, single-cell genomics</small></div>
+<div><i class="ti ti-dna" aria-hidden="true"></i><b>Research scientist</b><small>molecular biology, bioinformatics and single-cell genomics</small></div>
 <i class="ti ti-plus arr" aria-hidden="true"></i>
 <div><i class="ti ti-speakerphone" aria-hidden="true"></i><b>Science communicator</b><small>writing, editing, talks and outreach</small></div>
 </div>
@@ -578,7 +579,7 @@ nav a:hover{color:#fff}nav a[aria-current=page]{color:#fff;border-color:var(--ac
 footer{background:var(--dark);color:#a8a8a8;padding:28px 0;font-size:14px;margin-top:0}
 </style>
 <dialog class="lb" id="lb" aria-labelledby="lbc"><form method="dialog"><button class="x" aria-label="Close photo"><i class="ti ti-x" aria-hidden="true"></i></button></form><div id="lbm"></div><button class="nv pv" id="lbp" aria-label="Previous photo"><i class="ti ti-chevron-left" aria-hidden="true"></i></button><button class="nv nx" id="lbn" aria-label="Next photo"><i class="ti ti-chevron-right" aria-hidden="true"></i></button><p id="lbc"></p></dialog>
-<footer><div class="wrap">© 2026 Maithê Rocha Monteiro de Barros · <span class="note" style="color:#f9a66c">Draft. Photos and CUPS blog links come next.</span></div></footer>
+<footer><div class="wrap">© 2026 Maithê Rocha Monteiro de Barros</div></footer>
 
 <script>
 {
